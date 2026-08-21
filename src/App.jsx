@@ -1,6 +1,6 @@
 import React from 'react'
 import Navbar from './components/Navbar'
-import Hero from './components/Hero'
+import Hero from './components/Homecomponent/Hero'
 import { Routes  , Route } from 'react-router-dom'
 import Home from './pages/Home'
 import Movies from './pages/Movies'

@@ -1,5 +1,6 @@
 import React from 'react'
 import { Clapperboard } from 'lucide-react'
+import { Link } from 'react-router-dom'
 const Navbar = () => {
   return (
     <div className='flex justify-between px-10 py-1 items-center'>
@@ -9,8 +10,8 @@ const Navbar = () => {
         </div>
 
         <div className='font-semibold text-X1 flex gap-10'>
-            <a href="">Home</a>
-            <a href="">Movies</a>
+            <Link to={'/'}>Home</Link>
+           <Link to={'/movies'}>Movies</Link>
             <a href="">Genres</a>
             <a href="">Favourite</a>
         </div>
